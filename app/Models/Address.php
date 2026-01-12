@@ -13,7 +13,7 @@ class Address extends Model
         'order_id',
         'first_name',
         'last_name',
-        '',
+        'phone',
         'street_address',
         'city',
         'state',
